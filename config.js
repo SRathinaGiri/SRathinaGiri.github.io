@@ -3,17 +3,22 @@ window.PORTFOLIO_CONFIG = {
 
   // Featured repositories appear first and receive a visual highlight.
   featured: [
+    "AutoFlowMate",
+    "HMG64",
     "3DTunnelRush",
     "CalendarApp",
     "FAME",
+    "InterestingCalculator",
     "BarRacingImage",
     "FlowTank",
     "PowerBI",
     "65536",
     "IFSAnimator",
+    "StereoMovieAligner",
     "3D-Fortris",
     "IndianRummy",
     "ThirukkuralApp",
+    "MurphyLaws",
   ],
 
   // Add repository names here when they should not appear on the portfolio.
@@ -22,506 +27,613 @@ window.PORTFOLIO_CONFIG = {
   // Bundled offline-first repository snapshot to ensure instant rendering without API rate limits.
   repositories: [
     {
-        "name": "CalendarApp",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-10-21T17:24:14Z",
-        "html_url": "https://github.com/SRathinaGiri/CalendarApp",
-        "fork": false,
-        "archived": false
+      "name": "PowerBIGroupHeaderMatrix",
+      "language": "TypeScript",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-11-27T02:19:33Z",
+      "html_url": "https://github.com/SRathinaGiri/PowerBIGroupHeaderMatrix",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "stereopi-finder",
-        "language": "PowerShell",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-10-21T16:35:54Z",
-        "html_url": "https://github.com/SRathinaGiri/stereopi-finder",
-        "fork": false,
-        "archived": false
+      "name": "AutoFlowMate",
+      "language": "Rust",
+      "has_pages": true,
+      "stargazers_count": 2,
+      "updated_at": "2026-11-21T23:58:14Z",
+      "html_url": "https://github.com/SRathinaGiri/AutoFlowMate",
+      "homepage": "https://srathinagiri.github.io/AutoFlowMate/",
+      "topics": [
+        "agent-skills",
+        "automation",
+        "claude-code-plugin",
+        "desktop-automation",
+        "dpdp",
+        "egui",
+        "excel",
+        "gemini-cli-extension",
+        "gst",
+        "no-code",
+        "ocr",
+        "pdf",
+        "redaction",
+        "robotic-process-automation",
+        "rpa",
+        "rust",
+        "tally",
+        "windows",
+        "workflow-automation"
+      ],
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "3DTunnelRush",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 2,
-        "updated_at": "2026-10-21T09:22:11Z",
-        "html_url": "https://github.com/SRathinaGiri/3DTunnelRush",
-        "fork": false,
-        "archived": false
+      "name": "ThirukkuralApp",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 2,
+      "updated_at": "2026-11-14T06:51:45Z",
+      "html_url": "https://github.com/SRathinaGiri/ThirukkuralApp",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "3DLabyrinth",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-10-21T02:32:11Z",
-        "html_url": "https://github.com/SRathinaGiri/3DLabyrinth",
-        "fork": false,
-        "archived": false
+      "name": "MurphyLaws",
+      "language": "HTML",
+      "has_pages": true,
+      "stargazers_count": 2,
+      "updated_at": "2026-11-14T06:51:28Z",
+      "html_url": "https://github.com/SRathinaGiri/MurphyLaws",
+      "homepage": "https://srathinagiri.github.io/MurphyLaws/",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "StereoMask",
-        "language": "C++",
-        "has_pages": false,
-        "stargazers_count": 3,
-        "updated_at": "2026-10-20T10:56:19Z",
-        "html_url": "https://github.com/SRathinaGiri/StereoMask",
-        "fork": false,
-        "archived": false
+      "name": "StereoMovieAligner",
+      "language": "C++",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-09T05:28:15Z",
+      "html_url": "https://github.com/SRathinaGiri/StereoMovieAligner",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "PowerBI",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 16,
-        "updated_at": "2026-10-17T12:28:19Z",
-        "html_url": "https://github.com/SRathinaGiri/PowerBI",
-        "fork": false,
-        "archived": false
+      "name": "3D-Fortris",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-08T03:37:09Z",
+      "html_url": "https://github.com/SRathinaGiri/3D-Fortris",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "PDFCraft-IN",
-        "language": "Rust",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-10-15T07:06:35Z",
-        "html_url": "https://github.com/SRathinaGiri/PDFCraft-IN",
-        "fork": false,
-        "archived": false
+      "name": "StereoFractalMoviePro",
+      "language": "C++",
+      "has_pages": false,
+      "stargazers_count": 3,
+      "updated_at": "2026-11-07T14:54:09Z",
+      "html_url": "https://github.com/SRathinaGiri/StereoFractalMoviePro",
+      "topics": [
+        "3d-video",
+        "anaglyph",
+        "cpp20",
+        "ffmpeg",
+        "qt6",
+        "stereoscopic-3d",
+        "video-generator"
+      ],
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "TallyPy",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-10-11T16:37:58Z",
-        "html_url": "https://github.com/SRathinaGiri/TallyPy",
-        "fork": false,
-        "archived": false
+      "name": "3DLabyrinth",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-07T13:59:13Z",
+      "html_url": "https://github.com/SRathinaGiri/3DLabyrinth",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "65536",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-10-11T09:31:48Z",
-        "html_url": "https://github.com/SRathinaGiri/65536",
-        "fork": false,
-        "archived": false
+      "name": "HMG64",
+      "language": "xBase",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-07T07:30:50Z",
+      "html_url": "https://github.com/SRathinaGiri/HMG64",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "StereoFractalMoviePro",
-        "language": "C++",
-        "has_pages": false,
-        "stargazers_count": 2,
-        "updated_at": "2026-10-07T19:08:31Z",
-        "html_url": "https://github.com/SRathinaGiri/StereoFractalMoviePro",
-        "fork": false,
-        "archived": false
+      "name": "PDFCraft-IN",
+      "language": "Rust",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-07T06:23:29Z",
+      "html_url": "https://github.com/SRathinaGiri/PDFCraft-IN",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "MB3DLinuxRenderer",
-        "language": "Pascal",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-09-14T06:27:05Z",
-        "html_url": "https://github.com/SRathinaGiri/MB3DLinuxRenderer",
-        "fork": false,
-        "archived": false
+      "name": "CalendarApp",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-06T11:11:03Z",
+      "html_url": "https://github.com/SRathinaGiri/CalendarApp",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "IndianRummy",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-09-01T03:30:00Z",
-        "html_url": "https://github.com/SRathinaGiri/IndianRummy",
-        "fork": false,
-        "archived": false
+      "name": "FAME",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 1,
+      "updated_at": "2026-11-06T11:10:27Z",
+      "html_url": "https://github.com/SRathinaGiri/FAME",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "KNIME-CaseStudy",
-        "language": null,
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-08-30T02:04:38Z",
-        "html_url": "https://github.com/SRathinaGiri/KNIME-CaseStudy",
-        "fork": false,
-        "archived": false
+      "name": "ShapePutter",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-05T03:02:02Z",
+      "html_url": "https://github.com/SRathinaGiri/ShapePutter",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "MLDemo",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-08-25T00:53:25Z",
-        "html_url": "https://github.com/SRathinaGiri/MLDemo",
-        "fork": false,
-        "archived": false
+      "name": "3DTunnelRush",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 2,
+      "updated_at": "2026-11-05T03:01:58Z",
+      "html_url": "https://github.com/SRathinaGiri/3DTunnelRush",
+      "homepage": "https://srathinagiri.github.io/3DTunnelRush/",
+      "topics": [
+        "3dtunnel",
+        "anaglyph-3d",
+        "cross-eye-3d",
+        "html5-game",
+        "javascript-game",
+        "offline-first",
+        "pwa",
+        "stereoscopic-3d",
+        "tunnelrush",
+        "webgl"
+      ],
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "BeIndian-ExcelAddin",
-        "language": "VBA",
-        "has_pages": false,
-        "stargazers_count": 2,
-        "updated_at": "2026-08-16T08:04:47Z",
-        "html_url": "https://github.com/SRathinaGiri/BeIndian-ExcelAddin",
-        "fork": false,
-        "archived": false
+      "name": "65536",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-11-05T03:01:49Z",
+      "html_url": "https://github.com/SRathinaGiri/65536",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "3d-spirograph",
-        "language": "HTML",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-08-16T05:40:11Z",
-        "html_url": "https://github.com/SRathinaGiri/3d-spirograph",
-        "fork": false,
-        "archived": false
+      "name": "PowerBI",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 16,
+      "updated_at": "2026-10-30T19:52:01Z",
+      "html_url": "https://github.com/SRathinaGiri/PowerBI",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "Jigsaw",
-        "language": "HTML",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-08-14T09:20:47Z",
-        "html_url": "https://github.com/SRathinaGiri/Jigsaw",
-        "fork": false,
-        "archived": false
+      "name": "InterestingCalculator",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 1,
+      "updated_at": "2026-10-30T03:08:36Z",
+      "html_url": "https://github.com/SRathinaGiri/InterestingCalculator",
+      "homepage": "https://srathinagiri.github.io/InterestingCalculator/",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "FAME",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 1,
-        "updated_at": "2026-07-26T03:31:14Z",
-        "html_url": "https://github.com/SRathinaGiri/FAME",
-        "fork": false,
-        "archived": false
+      "name": "stereopi-finder",
+      "language": "PowerShell",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-10-21T16:35:54Z",
+      "html_url": "https://github.com/SRathinaGiri/stereopi-finder",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "FlowTank",
-        "language": "TypeScript",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-07-17T06:02:57Z",
-        "html_url": "https://github.com/SRathinaGiri/FlowTank",
-        "fork": false,
-        "archived": false
+      "name": "StereoMask",
+      "language": "C++",
+      "has_pages": false,
+      "stargazers_count": 3,
+      "updated_at": "2026-10-20T10:56:19Z",
+      "html_url": "https://github.com/SRathinaGiri/StereoMask",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "PowerBIGroupHeaderMatrix",
-        "language": "HTML",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-07-17T06:02:56Z",
-        "html_url": "https://github.com/SRathinaGiri/PowerBIGroupHeaderMatrix",
-        "fork": false,
-        "archived": false
+      "name": "TallyPy",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-10-11T16:37:58Z",
+      "html_url": "https://github.com/SRathinaGiri/TallyPy",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "BarRacingImage",
-        "language": "TypeScript",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-07-08T12:38:38Z",
-        "html_url": "https://github.com/SRathinaGiri/BarRacingImage",
-        "fork": false,
-        "archived": false
+      "name": "MB3DLinuxRenderer",
+      "language": "Pascal",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-09-14T06:27:05Z",
+      "html_url": "https://github.com/SRathinaGiri/MB3DLinuxRenderer",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "IndianCardDonkeyGame",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-21T13:11:19Z",
-        "html_url": "https://github.com/SRathinaGiri/IndianCardDonkeyGame",
-        "fork": false,
-        "archived": false
+      "name": "IndianRummy",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-09-01T03:30:00Z",
+      "html_url": "https://github.com/SRathinaGiri/IndianRummy",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "SmartSplit",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:24:03Z",
-        "html_url": "https://github.com/SRathinaGiri/SmartSplit",
-        "fork": false,
-        "archived": false
+      "name": "KNIME-CaseStudy",
+      "language": null,
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-08-30T02:04:38Z",
+      "html_url": "https://github.com/SRathinaGiri/KNIME-CaseStudy",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "TrichyAURA",
-        "language": "HTML",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:24:02Z",
-        "html_url": "https://github.com/SRathinaGiri/TrichyAURA",
-        "fork": false,
-        "archived": false
+      "name": "MLDemo",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-08-25T00:53:25Z",
+      "html_url": "https://github.com/SRathinaGiri/MLDemo",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "mb3d-lazarus",
-        "language": "Pascal",
-        "has_pages": false,
-        "stargazers_count": 5,
-        "updated_at": "2026-06-12T04:24:01Z",
-        "html_url": "https://github.com/SRathinaGiri/mb3d-lazarus",
-        "fork": false,
-        "archived": false
+      "name": "BeIndian-ExcelAddin",
+      "language": "VBA",
+      "has_pages": false,
+      "stargazers_count": 2,
+      "updated_at": "2026-08-16T08:04:47Z",
+      "html_url": "https://github.com/SRathinaGiri/BeIndian-ExcelAddin",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "Unity3DGallery",
-        "language": "C#",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:05:05Z",
-        "html_url": "https://github.com/SRathinaGiri/Unity3DGallery",
-        "fork": false,
-        "archived": false
+      "name": "3d-spirograph",
+      "language": "HTML",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-08-16T05:40:11Z",
+      "html_url": "https://github.com/SRathinaGiri/3d-spirograph",
+      "homepage": "https://srathinagiri.github.io/3d-spirograph/",
+      "topics": [
+        "spirograph",
+        "stereoscopic",
+        "threejs",
+        "visualization",
+        "webgl"
+      ],
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "ThirunelveliAURA",
-        "language": "HTML",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:05:03Z",
-        "html_url": "https://github.com/SRathinaGiri/ThirunelveliAURA",
-        "fork": false,
-        "archived": false
+      "name": "Jigsaw",
+      "language": "HTML",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-08-14T09:20:47Z",
+      "html_url": "https://github.com/SRathinaGiri/Jigsaw",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "TesseractOCR",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:05:02Z",
-        "html_url": "https://github.com/SRathinaGiri/TesseractOCR",
-        "fork": false,
-        "archived": false
+      "name": "FlowTank",
+      "language": "TypeScript",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-07-17T06:02:57Z",
+      "html_url": "https://github.com/SRathinaGiri/FlowTank",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "TallyPythonAutomation",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-06-12T04:05:01Z",
-        "html_url": "https://github.com/SRathinaGiri/TallyPythonAutomation",
-        "fork": false,
-        "archived": false
+      "name": "BarRacingImage",
+      "language": "TypeScript",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-07-08T12:38:38Z",
+      "html_url": "https://github.com/SRathinaGiri/BarRacingImage",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "TallyConnector",
-        "language": "xBase",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:57Z",
-        "html_url": "https://github.com/SRathinaGiri/TallyConnector",
-        "fork": false,
-        "archived": false
+      "name": "IndianCardDonkeyGame",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-21T13:11:19Z",
+      "html_url": "https://github.com/SRathinaGiri/IndianCardDonkeyGame",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "ShapePutter",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:55Z",
-        "html_url": "https://github.com/SRathinaGiri/ShapePutter",
-        "fork": false,
-        "archived": false
+      "name": "SmartSplit",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:24:03Z",
+      "html_url": "https://github.com/SRathinaGiri/SmartSplit",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "SeleniumRPA",
-        "language": "HTML",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:54Z",
-        "html_url": "https://github.com/SRathinaGiri/SeleniumRPA",
-        "fork": false,
-        "archived": false
+      "name": "TrichyAURA",
+      "language": "HTML",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:24:02Z",
+      "html_url": "https://github.com/SRathinaGiri/TrichyAURA",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "SeleniumGSTExample",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:53Z",
-        "html_url": "https://github.com/SRathinaGiri/SeleniumGSTExample",
-        "fork": false,
-        "archived": false
+      "name": "mb3d-lazarus",
+      "language": "Pascal",
+      "has_pages": false,
+      "stargazers_count": 5,
+      "updated_at": "2026-06-12T04:24:01Z",
+      "html_url": "https://github.com/SRathinaGiri/mb3d-lazarus",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "PowerBIThemeMaker",
-        "language": "HTML",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-06-12T04:04:52Z",
-        "html_url": "https://github.com/SRathinaGiri/PowerBIThemeMaker",
-        "fork": false,
-        "archived": false
+      "name": "Unity3DGallery",
+      "language": "C#",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:05:05Z",
+      "html_url": "https://github.com/SRathinaGiri/Unity3DGallery",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "BeIndian1",
-        "language": null,
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:50Z",
-        "html_url": "https://github.com/SRathinaGiri/BeIndian1",
-        "fork": false,
-        "archived": false
+      "name": "ThirunelveliAURA",
+      "language": "HTML",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:05:03Z",
+      "html_url": "https://github.com/SRathinaGiri/ThirunelveliAURA",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "Interest-ingCalculator",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:50Z",
-        "html_url": "https://github.com/SRathinaGiri/Interest-ingCalculator",
-        "fork": false,
-        "archived": false
+      "name": "TesseractOCR",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:05:02Z",
+      "html_url": "https://github.com/SRathinaGiri/TesseractOCR",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "BeIndian",
-        "language": null,
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:47Z",
-        "html_url": "https://github.com/SRathinaGiri/BeIndian",
-        "fork": false,
-        "archived": false
+      "name": "TallyPythonAutomation",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-06-12T04:05:01Z",
+      "html_url": "https://github.com/SRathinaGiri/TallyPythonAutomation",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "3DMovingStereoVideo",
-        "language": "C++",
-        "has_pages": false,
-        "stargazers_count": 1,
-        "updated_at": "2026-06-12T04:04:41Z",
-        "html_url": "https://github.com/SRathinaGiri/3DMovingStereoVideo",
-        "fork": false,
-        "archived": false
+      "name": "TallyConnector",
+      "language": "xBase",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:57Z",
+      "html_url": "https://github.com/SRathinaGiri/TallyConnector",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "3D-Stereo-Kaleidoscope",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-06-12T04:04:39Z",
-        "html_url": "https://github.com/SRathinaGiri/3D-Stereo-Kaleidoscope",
-        "fork": false,
-        "archived": false
+      "name": "SeleniumRPA",
+      "language": "HTML",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:54Z",
+      "html_url": "https://github.com/SRathinaGiri/SeleniumRPA",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "ThirukkuralApp",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 1,
-        "updated_at": "2026-04-27T19:30:57Z",
-        "html_url": "https://github.com/SRathinaGiri/ThirukkuralApp",
-        "fork": false,
-        "archived": false
+      "name": "SeleniumGSTExample",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:53Z",
+      "html_url": "https://github.com/SRathinaGiri/SeleniumGSTExample",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "XACT",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-04-03T23:44:07Z",
-        "html_url": "https://github.com/SRathinaGiri/XACT",
-        "fork": false,
-        "archived": false
+      "name": "PowerBIThemeMaker",
+      "language": "HTML",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-06-12T04:04:52Z",
+      "html_url": "https://github.com/SRathinaGiri/PowerBIThemeMaker",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "IFSAnimator",
-        "language": "Python",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-03-28T16:23:43Z",
-        "html_url": "https://github.com/SRathinaGiri/IFSAnimator",
-        "fork": false,
-        "archived": false
+      "name": "BeIndian1",
+      "language": null,
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:50Z",
+      "html_url": "https://github.com/SRathinaGiri/BeIndian1",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "DataCube3D",
-        "language": "HTML",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-03-17T13:40:39Z",
-        "html_url": "https://github.com/SRathinaGiri/DataCube3D",
-        "fork": false,
-        "archived": false
+      "name": "Interest-ingCalculator",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:50Z",
+      "html_url": "https://github.com/SRathinaGiri/Interest-ingCalculator",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "3D-Fortris",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2026-02-15T03:31:02Z",
-        "html_url": "https://github.com/SRathinaGiri/3D-Fortris",
-        "fork": false,
-        "archived": false
+      "name": "BeIndian",
+      "language": null,
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:47Z",
+      "html_url": "https://github.com/SRathinaGiri/BeIndian",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "ICAI-Journal-Excel",
-        "language": null,
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2026-01-08T13:33:57Z",
-        "html_url": "https://github.com/SRathinaGiri/ICAI-Journal-Excel",
-        "fork": false,
-        "archived": false
+      "name": "3DMovingStereoVideo",
+      "language": "C++",
+      "has_pages": false,
+      "stargazers_count": 1,
+      "updated_at": "2026-06-12T04:04:41Z",
+      "html_url": "https://github.com/SRathinaGiri/3DMovingStereoVideo",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "ThiruppugazhThedal",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2025-10-23T09:55:13Z",
-        "html_url": "https://github.com/SRathinaGiri/ThiruppugazhThedal",
-        "fork": false,
-        "archived": false
+      "name": "3D-Stereo-Kaleidoscope",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2026-06-12T04:04:39Z",
+      "html_url": "https://github.com/SRathinaGiri/3D-Stereo-Kaleidoscope",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "Fireworks3D",
-        "language": "HTML",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2025-10-19T13:01:40Z",
-        "html_url": "https://github.com/SRathinaGiri/Fireworks3D",
-        "fork": false,
-        "archived": false
+      "name": "XACT",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-04-03T23:44:07Z",
+      "html_url": "https://github.com/SRathinaGiri/XACT",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "CircleMagic3D",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2025-10-19T06:02:47Z",
-        "html_url": "https://github.com/SRathinaGiri/CircleMagic3D",
-        "fork": false,
-        "archived": false
+      "name": "IFSAnimator",
+      "language": "Python",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-03-28T16:23:43Z",
+      "html_url": "https://github.com/SRathinaGiri/IFSAnimator",
+      "topics": [
+        "python-pyside6-qt-3d-animation-stereo"
+      ],
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "Thayam",
-        "language": "JavaScript",
-        "has_pages": true,
-        "stargazers_count": 0,
-        "updated_at": "2025-10-05T18:33:53Z",
-        "html_url": "https://github.com/SRathinaGiri/Thayam",
-        "fork": false,
-        "archived": false
+      "name": "DataCube3D",
+      "language": "HTML",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-03-17T13:40:39Z",
+      "html_url": "https://github.com/SRathinaGiri/DataCube3D",
+      "fork": false,
+      "archived": false
     },
     {
-        "name": "WordCloud",
-        "language": "HTML",
-        "has_pages": false,
-        "stargazers_count": 0,
-        "updated_at": "2025-09-05T09:31:26Z",
-        "html_url": "https://github.com/SRathinaGiri/WordCloud",
-        "fork": false,
-        "archived": false
+      "name": "ICAI-Journal-Excel",
+      "language": null,
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2026-01-08T13:33:57Z",
+      "html_url": "https://github.com/SRathinaGiri/ICAI-Journal-Excel",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "ThiruppugazhThedal",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2025-10-23T09:55:13Z",
+      "html_url": "https://github.com/SRathinaGiri/ThiruppugazhThedal",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Fireworks3D",
+      "language": "HTML",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2025-10-19T13:01:40Z",
+      "html_url": "https://github.com/SRathinaGiri/Fireworks3D",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "CircleMagic3D",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2025-10-19T06:02:47Z",
+      "html_url": "https://github.com/SRathinaGiri/CircleMagic3D",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Thayam",
+      "language": "JavaScript",
+      "has_pages": true,
+      "stargazers_count": 0,
+      "updated_at": "2025-10-05T18:33:53Z",
+      "html_url": "https://github.com/SRathinaGiri/Thayam",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "WordCloud",
+      "language": "HTML",
+      "has_pages": false,
+      "stargazers_count": 0,
+      "updated_at": "2025-09-05T09:31:26Z",
+      "html_url": "https://github.com/SRathinaGiri/WordCloud",
+      "fork": false,
+      "archived": false
     }
-],
+  ],
 
   // External standalone sites and platforms that should appear in the card showcase.
   sites: [
@@ -561,6 +673,20 @@ window.PORTFOLIO_CONFIG = {
       featured: false,
       stargazers_count: 0,
     },
+    {
+      name: "Dual-Lens-3D-Camera",
+      title: "Dual Lens 3D Camera (Android)",
+      description:
+        "An open-source Android Kotlin & OpenCV camera app for capturing aligned stereoscopic 3D photos and videos using dual rear phone lenses or separate cameras.",
+      categories: ["3D & Graphics", "Android Apps"],
+      language: "Kotlin",
+      html_url: "https://github.com/SRathinaGiri/Dual-Lens-3D-Camera",
+      homepage: "https://github.com/SRathinaGiri/Dual-Lens-3D-Camera/releases",
+      topics: ["android", "kotlin", "camera2", "opencv", "stereoscopic-3d"],
+      featured: false,
+      stargazers_count: 0,
+      updated_at: "2026-12-03T17:51:12Z",
+    },
   ],
 
   // Curated titles, descriptions, categories, and demo links for all repositories.
@@ -569,33 +695,35 @@ window.PORTFOLIO_CONFIG = {
     "3DTunnelRush": {
       title: "3D Tunnel Rush",
       description:
-        "A high-speed 3D stereoscopic neon tunnel rush PWA built with Three.js and WebGL, featuring 2D, Parallel, Cross-eye, and Anaglyph 3D modes.",
+        "A high-speed 3D stereoscopic neon tunnel rush PWA & Android app built with Three.js and WebGL, featuring 2D, Parallel, Cross-eye, and Anaglyph 3D modes.",
       homepage: "https://srathinagiri.github.io/3DTunnelRush/",
-      categories: ["Games", "3D & Graphics", "Web Apps"],
+      categories: ["Games", "3D & Graphics", "Web Apps", "Android Apps"],
     },
     "3DLabyrinth": {
       title: "3D Labyrinth",
       description:
-        "A procedural 3D stereoscopic tilt-maze game with gyroscope controls, rolling physics, sliding gates, and multi-mode 3D rendering.",
+        "A procedural 3D stereoscopic tilt-maze PWA & Android app with gyroscope controls, rolling physics, sliding gates, and multi-mode 3D rendering.",
       homepage: "https://srathinagiri.github.io/3DLabyrinth/",
-      categories: ["Games", "3D & Graphics", "Web Apps"],
+      categories: ["Games", "3D & Graphics", "Web Apps", "Android Apps"],
     },
     "65536": {
       title: "65536 – Reverse 2048",
       description:
-        "An addictive, tactical HTML5 Progressive Web App game that inverts the iconic 2048 mechanic on its head.",
+        "An addictive, tactical Progressive Web App & Android game that inverts the iconic 2048 mechanic on its head.",
       homepage: "https://srathinagiri.github.io/65536/",
-      categories: ["Games", "Web Apps"],
+      categories: ["Games", "Web Apps", "Android Apps"],
     },
     "3D-Fortris": {
       title: "3D Fortris",
-      description: "A Three.js puzzle game where familiar falling pieces move inside a cubic 3D space.",
-      categories: ["Games", "3D & Graphics"],
+      description:
+        "A Three.js puzzle PWA & Android app where familiar falling pieces move inside a cubic 3D space.",
+      categories: ["Games", "3D & Graphics", "Web Apps", "Android Apps"],
     },
     IndianRummy: {
-      title: "Indian Rummy PWA",
-      description: "A full-featured browser-based Indian Rummy game with AI play and offline PWA support.",
-      categories: ["Games", "Web Apps"],
+      title: "Indian Rummy",
+      description:
+        "A full-featured Indian Rummy game with AI play, offline PWA support, and Windows and Android app releases.",
+      categories: ["Games", "Web Apps", "Desktop Apps", "Android Apps"],
     },
     IndianCardDonkeyGame: {
       title: "Indian Card Game Donkey",
@@ -614,8 +742,8 @@ window.PORTFOLIO_CONFIG = {
     ShapePutter: {
       title: "ShapePutter Physics Puzzle",
       description:
-        "A physics-based browser puzzle game with generated shapes, moving obstacles, progressive levels, and offline PWA support.",
-      categories: ["Games", "Web Apps"],
+        "A physics-based puzzle PWA & Android app with generated shapes, moving obstacles, progressive levels, and offline support.",
+      categories: ["Games", "Web Apps", "Android Apps"],
     },
     SmartSplit: {
       title: "SmartSplit Liquid Puzzle",
@@ -633,11 +761,11 @@ window.PORTFOLIO_CONFIG = {
 
     // ----------------- Business & Financial Tools -----------------
     CalendarApp: {
-      title: "Calendar App (Offline PWA)",
+      title: "Calendar App",
       description:
-        "A standalone, local-first personal calendar and daily organizer PWA powered by client-side SQLite WASM, IndexedDB, and AES-256-GCM encryption at rest.",
+        "A standalone, local-first personal calendar and daily organizer available as an offline PWA and Windows desktop app, powered by SQLite WASM, IndexedDB, and AES-256-GCM encryption.",
       homepage: "https://srathinagiri.github.io/CalendarApp/",
-      categories: ["Business Tools", "Web Apps"],
+      categories: ["Business Tools", "Web Apps", "Desktop Apps"],
     },
     "PDFCraft-IN": {
       title: "PDFCraft-IN",
@@ -649,7 +777,21 @@ window.PORTFOLIO_CONFIG = {
     FAME: {
       title: "FAME Financial Accounting",
       description:
-        "Financial accounting under a modern environment, built as a browser-based application.",
+        "Financial accounting under a modern environment, available as a browser-based PWA with Windows and Android app releases.",
+      categories: ["Business Tools", "Web Apps", "Desktop Apps", "Android Apps"],
+    },
+    HMG64: {
+      title: "HMG64 (HMG 5 – 64-bit)",
+      description:
+        "A modern 64-bit revamp of Harbour MiniGUI (HMG 3.6) with Harbour, MinGW-w64, UNICODE and ANSI library builds, automated testing, and standalone HMG5 Windows distribution.",
+      homepage: "https://github.com/SRathinaGiri/HMG64/releases",
+      categories: ["Desktop Apps", "Business Tools"],
+    },
+    InterestingCalculator: {
+      title: "Interest(ing) Calculator (Offline PWA)",
+      description:
+        "An installable, offline-ready Progressive Web App for Loan, Fixed Deposit, and Recurring Deposit calculations with interactive ECharts, full schedules, CSV export, and shareable PDF reports.",
+      homepage: "https://srathinagiri.github.io/InterestingCalculator/",
       categories: ["Business Tools", "Web Apps"],
     },
     BeIndian: {
@@ -746,7 +888,7 @@ window.PORTFOLIO_CONFIG = {
     PowerBIGroupHeaderMatrix: {
       title: "Grouped Header Matrix",
       description:
-        "A Power BI custom visual providing multi-level grouped column headers and flexible matrix grid layouts for financial reporting.",
+        "An Excel-style Power BI matrix custom visual for MIS and P&L reports with per-column expand/collapse groups, full-row highlighting, variance column coloring, separator bands, and per-header styling.",
       categories: ["Data & BI", "Visualization", "Business Tools"],
     },
     PowerBIThemeMaker: {
@@ -757,6 +899,13 @@ window.PORTFOLIO_CONFIG = {
     },
 
     // ----------------- Automation & Desktop Tools -----------------
+    AutoFlowMate: {
+      title: "AutoFlowMate",
+      description:
+        "A free, open-source Windows RPA desktop app built in Rust with visual flowcharts and macro recording for Excel, PDF, Word, email, Tally, web, OCR, and offline DPDP redaction in 17 languages.",
+      homepage: "https://srathinagiri.github.io/AutoFlowMate/",
+      categories: ["Automation", "Desktop Apps", "Business Tools"],
+    },
     SeleniumGSTExample: {
       title: "Selenium GST Portal Scraper",
       description:
@@ -802,7 +951,7 @@ window.PORTFOLIO_CONFIG = {
       description:
         "An Android application that discovers a StereoPi camera system on a phone hotspot or local network and launches its stereoscopic web interface.",
       homepage: "https://github.com/SRathinaGiri/stereopi-finder/releases",
-      categories: ["3D & Graphics", "Desktop Apps"],
+      categories: ["3D & Graphics", "Android Apps"],
     },
     "3d-spirograph": {
       title: "3D Spirograph Creator",
@@ -868,6 +1017,13 @@ window.PORTFOLIO_CONFIG = {
         "A Qt and OpenCV precision masking tool for editing, aligning, feathering, and exporting side-by-side stereo images.",
       categories: ["3D & Graphics", "Desktop Apps"],
     },
+    StereoMovieAligner: {
+      title: "Stereo Aligner (StereoMovieAligner)",
+      description:
+        "A Qt 6 C++ and OpenCV desktop application for frame-accurate synchronization, SIFT/RANSAC auto-alignment, color matching, and 3D MP4 export of dual-camera videos.",
+      homepage: "https://github.com/SRathinaGiri/StereoMovieAligner/releases",
+      categories: ["3D & Graphics", "Desktop Apps"],
+    },
     Unity3DGallery: {
       title: "Unity 3D Meta Quest VR Gallery",
       description:
@@ -882,6 +1038,13 @@ window.PORTFOLIO_CONFIG = {
     },
 
     // ----------------- Tamil & Culture -----------------
+    MurphyLaws: {
+      title: "மர்பி விதிகள் – Murphy's Laws in Tamil",
+      description:
+        "An installable offline Progressive Web App featuring 1,642 Murphy's Laws in Tamil with word search, recurring-word filters, paging, bookmarks, and link sharing.",
+      homepage: "https://srathinagiri.github.io/MurphyLaws/",
+      categories: ["Tamil & Culture", "Web Apps"],
+    },
     ThirukkuralApp: {
       title: "Thirukkural PWA",
       description:
